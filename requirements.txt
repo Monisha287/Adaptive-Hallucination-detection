@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+torch
+transformers
+accelerate
+datasets
+sentence-transformers
+scikit-learn
+streamlit
+joblib

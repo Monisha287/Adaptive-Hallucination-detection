@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+*.joblib
+*.pt
+*.pth
+*.safetensors
+hallucination_features.csv
+results_comparison.csv
+method_comparison.png
+roc_curves.png
+confusion_matrices.png
+logs.txt
