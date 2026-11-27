@@ -120,14 +120,3 @@ The notebook uses NLI entailment against TruthfulQA's best and incorrect answers
 
 The notebook sets the random seed to `42`. Exact results can still vary with library versions, hardware, model revisions, and generation behavior.
 
-## Citation
-
-If you use this project, cite the associated research paper:
-
-**Adaptive Hallucination Detection in Large Language Models Using Uncertainty Estimation.**
-
-Add the final author, conference, and publication details after they are confirmed.
-
-## License
-
-Add a license only after deciding which license applies to this project and confirming that all included materials can be redistributed under it.
